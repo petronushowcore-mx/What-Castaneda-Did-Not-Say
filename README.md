@@ -9,12 +9,18 @@
 [![Mutation battery](https://img.shields.io/badge/mutations-31%2F31-e36209)](#verification-harness)
 [![NC2.5 anchor](https://img.shields.io/badge/NC2.5%20v2.1-10.17605%2FOSF.IO%2FNHTC5-0969da)](https://doi.org/10.17605/OSF.IO/NHTC5)
 
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/petronushowcore-mx/What-Castaneda-Did-Not-Say@main/docs/architecture.svg" alt="Diagram: identity and the continuation field join into the assemblage position, which is not a point but their joint reading; a shift resolves into metamorphosis, a new identity, branching, or closure; closed addresses stay in a registry that never reuses them, resting on an admissibility foundation that is prior to the position it judges." width="720">
+</p>
+
+*The diagram cycles through the position's two inputs, the position itself, the four ways a shift can resolve, and the registry and foundation that closure rests on (§1, §3, §5, §6).*
+
 This repository contains the canonical English manuscript of *What Castaneda Did Not Say* together with its executable finite non-emptiness witness and isolated mutation battery, as one citable work in the NC2.5 (Navigational Cybernetics 2.5) corpus.
 
 > **Status (read first).** The essay gives a class-relative continuation-theoretic reading of the assemblage point's accessibility aspect. The executable companion imports the published NC2.5 source membership result, rechecks its declared numerical instance, and constructs one projection-preserving Crown-continuation expansion. It does not recompute full A1–A61 conformance, validate the manuscript's citations, prove Castaneda's ontology, supply a physical mechanism, or act as a proof-assistant formalisation.
 
 **Author:** Maksim Barziankou (MxBv) — [LinkedIn](https://www.linkedin.com/in/maxbarzenkov)  
-**Affiliation:** The Urgrund Laboratory  
+**Affiliation:** The Urgrund Laboratheory  
 **Website:** https://petronus.eu  
 **License:** CC BY-NC-ND 4.0  
 **Work DOI:** 10.17605/OSF.IO/7EUWK  
@@ -67,7 +73,7 @@ Every command exits non-zero on failure. `verify_nonemptiness.py` prints a JSON 
 
 ## How to cite
 
-> Barziankou, M. (2026). *What Castaneda Did Not Say: The Assemblage Point as an Identity-Relative Geometry of Admissible Continuation*. Navigational Cybernetics 2.5 corpus, The Urgrund Laboratory. DOI: [10.17605/OSF.IO/7EUWK](https://doi.org/10.17605/OSF.IO/7EUWK)
+> Barziankou, M. (2026). *What Castaneda Did Not Say: The Assemblage Point as an Identity-Relative Geometry of Admissible Continuation*. Navigational Cybernetics 2.5 corpus, The Urgrund Laboratheory. DOI: [10.17605/OSF.IO/7EUWK](https://doi.org/10.17605/OSF.IO/7EUWK)
 
 ```bibtex
 @misc{barziankou2026castaneda,
@@ -75,7 +81,7 @@ Every command exits non-zero on failure. `verify_nonemptiness.py` prints a JSON 
   title  = {What Castaneda Did Not Say: The Assemblage Point as an Identity-Relative Geometry of Admissible Continuation},
   year   = {2026},
   doi    = {10.17605/OSF.IO/7EUWK},
-  note   = {Navigational Cybernetics 2.5 corpus. The Urgrund Laboratory. License CC BY-NC-ND 4.0.}
+  note   = {Navigational Cybernetics 2.5 corpus. The Urgrund Laboratheory. License CC BY-NC-ND 4.0.}
 }
 ```
 
