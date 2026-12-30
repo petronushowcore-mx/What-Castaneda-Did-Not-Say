@@ -15,6 +15,8 @@
 
 *The diagram cycles through the position's two inputs, the position itself, the four ways a shift can resolve, and the registry and foundation that closure rests on (§1, §3, §5, §6).*
 
+> GitHub does not set all formulas of this essay. The article [What Castaneda Did Not Say](https://petronus.eu/blog/what-castaneda-did-not-say/) on petronus.eu shows all of them.
+
 This repository contains the canonical English manuscript of *What Castaneda Did Not Say* together with its executable finite non-emptiness witness and isolated mutation battery, as one citable work in the NC2.5 (Navigational Cybernetics 2.5) corpus.
 
 > **Status (read first).** The essay gives a class-relative continuation-theoretic reading of the assemblage point's accessibility aspect. The executable companion imports the published NC2.5 source membership result, rechecks its declared numerical instance, and constructs one projection-preserving Crown-continuation expansion. It does not recompute full A1–A61 conformance, validate the manuscript's citations, prove Castaneda's ontology, supply a physical mechanism, or act as a proof-assistant formalisation.
